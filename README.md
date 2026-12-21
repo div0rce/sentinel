@@ -1,4 +1,4 @@
-# Sentinel
+<p align="center"><img src="docs/readme/banner.svg" alt="Sentinel" width="100%"></p>
 
 [![CI](https://github.com/div0rce/sentinel/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/div0rce/sentinel/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
@@ -6,6 +6,10 @@
 Document question answering and structured extraction that cites its sources or refuses, routes uncertain results to a human reviewer, and records every decision in an append-only audit log.
 
 **The hard problem:** getting an LLM to answer from documents or fill a JSON schema is easy. Knowing which outputs are grounded, sending the doubtful ones to a person, and proving afterward who decided what is the hard part. Sentinel puts those rules in deterministic code around the model and tests them.
+
+## How it works
+
+<p align="center"><img src="docs/readme/how-it-works.svg" alt="Animated diagram, step by step: 1. A question comes in. Personal data is redacted. 2. Retrieval looks for passages that support it. 3. Nothing supports it? Refuse before calling the model. 4. Supported: the model answers and must cite. 5. A citation that wasn&#x27;t retrieved gets rejected. 6. Every step is a row in an append-only audit log." width="720"></p>
 
 ## Highlights
 
